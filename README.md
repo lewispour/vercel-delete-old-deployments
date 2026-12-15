@@ -59,29 +59,34 @@ export VERCEL_TEAM_ID="YOUR_TEAM_ID"
 
 Never commit your token or paste it into the script.
 
-### 4. Get the script
-
-```bash
-git clone https://github.com/lewispour/vercel-delete-old-deployments.git
-cd vercel-delete-old-deployments
-```
-
 ## Usage
 
-### Step 1: Dry run (nothing is deleted)
+### Option A: Run with npx (no install)
+
+**Step 1: Dry run (nothing is deleted)**
 
 ```bash
-node cleanup-all-vercel.js
+npx vercel-delete-old-deployments
 ```
 
 Review the output. Each deployment that would be removed is listed as `WOULD DELETE`, and a summary is printed at the end.
 
-### Step 2: Delete
+**Step 2: Delete**
 
 If everything looks correct, run:
 
 ```bash
-node cleanup-all-vercel.js --execute --confirm-team=$VERCEL_TEAM_ID
+npx vercel-delete-old-deployments --execute --confirm-team=$VERCEL_TEAM_ID
+```
+
+### Option B: Clone and run with Node
+
+```bash
+git clone https://github.com/lewispour/vercel-delete-old-deployments.git
+cd vercel-delete-old-deployments
+
+node cleanup-all-vercel.js                                          # dry run
+node cleanup-all-vercel.js --execute --confirm-team=$VERCEL_TEAM_ID # delete
 ```
 
 ### Example output
