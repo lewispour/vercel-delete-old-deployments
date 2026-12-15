@@ -134,7 +134,7 @@ DRY RUN COMPLETE. Nothing was deleted.
 No. The latest `READY` production deployment of each project is always kept, and any deployment with an alias or domain is skipped.
 
 **Does it work on Hobby accounts?**
-It works with any account that has a Team ID and a token scoped to it. The storage billing change applies to Pro teams.
+It works with any account that has a Team ID and a token scoped to it.
 
 **How long does it take?**
 Vercel limits alias lookups to about 300 per 10 minutes, so the script checks roughly one deployment every 2 seconds. Large teams can take a while. Leave it running.
