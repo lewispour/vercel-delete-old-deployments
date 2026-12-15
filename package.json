@@ -1,0 +1,17 @@
+{
+  "name": "vercel-delete-old-deployments",
+  "version": "1.0.0",
+  "description": "Bulk-delete old Vercel deployments across all projects while keeping the live production deployment. Reduce Vercel Deployment Storage costs.",
+  "main": "cleanup-all-vercel.js",
+  "bin": { "vercel-delete-old-deployments": "cleanup-all-vercel.js" },
+  "scripts": {
+    "dry-run": "node cleanup-all-vercel.js"
+  },
+  "engines": { "node": ">=18" },
+  "keywords": [
+    "vercel", "vercel-deployments", "delete-deployments", "bulk-delete",
+    "deployment-cleanup", "deployment-storage", "vercel-api", "cost-optimization", "cli"
+  ],
+  "repository": { "type": "git", "url": "git+https://github.com/lewispour/vercel-delete-old-deployments.git" },
+  "license": "MIT"
+}
