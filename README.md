@@ -48,7 +48,7 @@ Go to **[vercel.com/account/settings/tokens](https://vercel.com/account/settings
 
 ### 2. Find your Team ID
 
-In the Vercel dashboard, open your team, then go to **Settings → General** and copy the **Team ID** (it starts with `team_`).
+In the Vercel dashboard (**[vercel.com/docs/accounts#find-your-team-id](https://vercel.com/docs/accounts#find-your-team-id)**) (it starts with `team_`).
 
 ### 3. Export both as environment variables
 
